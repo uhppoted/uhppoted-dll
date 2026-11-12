@@ -3,6 +3,15 @@
 ![CCL](https://github.com/uhppoted/uhppoted-dll/workflows/ccl/badge.svg)
 
 
+<div align="center">
+
+_The primary repository for this project is hosted on codeberg: https://codeberg.org/uhppoted/uhppoted-dll_
+
+_The [github repository](https://github.com/uhppoted/uhppoted-dll) will be kept up to date and maintained as a courtesy and for archival
+releases but please use _codeberg_ for reporting issues, etc._
+</div>
+
+
 # uhppoted-dll
 
 Shared library (DLL) for `uhppoted-core` with bindings and examples for:
